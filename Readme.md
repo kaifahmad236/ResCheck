@@ -1,6 +1,8 @@
-# 🛡️ ResCheck
+# [🛡️ ResCheck](https://reschecks.streamlit.app/)
 
 **AI-Based Resume & Job Description Calibration Engine**
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-ResCheck%20Streamlit-2563EB?style=for-the-badge&logo=streamlit&logoColor=white)](https://reschecks.streamlit.app/)
 
 ResCheck is an NLP powered platform that analyzes how accurately a resume matches a job description. It delivers a calibrated score, skills gap analysis, ATS keyword verification, and actionable optimization insights.
 
